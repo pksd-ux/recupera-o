@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+p {
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    font-size: 0.9rem;
+    color: rgb(43, 35, 35);
+    
+    width: 100%;
+    max-width: 800px;
+    line-height: 1.6; 
+    margin-bottom: 1rem;
+
+}
+
+h1,h2,h3 {
+
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: rgb(43, 35, 35);
+    
+}
+
+.foto-jogo {
+    width: 15rem ;
+    height: 15rem;
+    border-radius: 10px;
+
+    display: block;
+    object-position: left;
+    object-fit: cover;
+
+    object-position: center;
+    flex-shrink: 0;
+}
+
+.moldura-jogo{
+    
+    
+    
+    padding: 15px ;
+    height: auto;
+    border-radius: 10px;
+
+    width: fit-content;
+    align-items: center;
+    display: flex;        
+
+    flex-direction: row;   
+     
+    gap: 2rem;             
+    
+    width: 100%;           
+    max-width: 900px;
+    box-shadow: 0 2px 10px rgba(10, 21, 71, 0.74);
+
+    background-color: rgb(13, 24, 31);
+}
+
+.texto-imagem{
+
+    font-family:'Segoe UI', Tahoma, sans-serif;
+    font-size: 1.1rem;
+    color: rgb(178, 205, 240);
+    
+    width: 100%;
+    max-width: 800px;
+    line-height: 1.6; 
+    margin-bottom: 1rem;
+    
+}
+.moldura-diferente{
+
+    background-color: rgb(0, 14, 11);
+    box-shadow: 0 2px 10px rgb(49, 59, 71);
+
+
+}
+.texto-personalizado{
+
+    color: rgb(177, 192, 141);
+}
+
+body{
+
+   background-color: #dbe1e8;
+    padding-top: 0.3rem;
+}
+#titulo {
+    gap: 1rem;
+    text-align: center;
+    width: 100%;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin-bottom: 1rem;
+}
+#introducao-site{
+    gap: 1rem;
+    top:35px;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+    gap: 0.8rem;
+    
+}
+.navbar ul {
+
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.8rem;
+    margin: 0;
+   
+}
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #1a1a1a;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease-in-out;
+}
+.navbar a {
+    color: #ffffff;         
+    text-decoration: none;   
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 1.1rem;
+    
+}
+.navbar.escondida{
+    transform: translateY(-100%);
+}
+.back{
+    
+    margin-top: 6rem;
+    height: 100%;
+    width: 90%;     
+    max-width: 1000px;      
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 3rem 5%;
+    margin: 100px auto 40px;
+   
+    
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    
+
+}
+#roda-pé{
+    font-size: 0.5rem;
+    text-align: center;
+}
